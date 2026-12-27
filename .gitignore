@@ -56,7 +56,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # next.js build output
 .next
@@ -67,3 +66,4 @@ package-lock.json
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat

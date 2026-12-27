@@ -20,7 +20,7 @@
     }
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node initiate && tsc",
     "pretty": "npx prettier . --write",
     "test": "jest"
   },
